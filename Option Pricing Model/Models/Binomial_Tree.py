@@ -51,10 +51,3 @@ def binomial_tree_option_pricing(spot_price, strike_price, risk_free_rate,
                 option_tree[j, i] = continuation
     
     return option_tree[0, 0]
-
-# Example
-european_call = binomial_tree_option_pricing(50, 55, 0.05, 1, 0.2, 100, "call", False)
-american_call = binomial_tree_option_pricing(50, 55, 0.05, 1, 0.2, 100, "call", True)
-
-print(f"European Call: ₹{european_call:.2f}")
-print(f"American Call: ₹{american_call:.2f}")
